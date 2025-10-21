@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Outsentia</title>
+  <meta name="description" content="Outsentia helps companies build high performing global teams and managed operations." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.ico" />
+</head>
+<body>
+  <header class="siteHeader">
+    <nav class="nav">
+      <a class="brand" href="#top">Outsentia</a>
+      <button class="menuButton" aria-label="Open menu" aria-expanded="false">Menu</button>
+      <ul class="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btnPrimary small">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="heroContent">
+        <h1>Build world class teams with Outsentia</h1>
+        <p>Talent as a Service and Management as a Service that integrate with your workflows and deliver consistent outcomes.</p>
+        <div class="heroActions">
+          <a href="#contact" class="btnPrimary">Get in touch</a>
+          <a href="#services" class="btnGhost">Explore services</a>
+        </div>
+      </div>
+      <div class="heroMedia">
+        <!-- Replace with your image inside assets if you have one -->
+        <img src="assets/hero.jpg" alt="Modern team working together" onerror="this.style.display='none'">
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="sectionHead">
+        <h2>Services</h2>
+        <p>Simple offerings you can start with today</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Talent as a Service</h3>
+          <p>Dedicated full time or part time talent across research, client service, compliance, engineering, and design. We recruit, onboard, and manage.</p>
+          <ul class="list">
+            <li>Role design and scorecards</li>
+            <li>Recruiting and vetting</li>
+            <li>Onboarding and training</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Management as a Service</h3>
+          <p>We run the team with clear KPIs and weekly reporting so you stay focused on growth.</p>
+          <ul class="list">
+            <li>Playbooks and SOPs</li>
+            <li>Quality control and coaching</li>
+            <li>Dashboards and reporting</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Partner Sourcing</h3>
+          <p>When you need a specialized partner, we find and manage the right provider while protecting quality and cost.</p>
+          <ul class="list">
+            <li>Vendor mapping and selection</li>
+            <li>Pilot and ramp plan</li>
+            <li>Ongoing oversight</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="sectionHead">
+        <h2>About Outsentia</h2>
+        <p>We combine global recruiting, rigorous process, and hands on management to deliver outcomes not just resumes.</p>
+      </div>
+
+      <div class="gridTwo">
+        <div>
+          <h4>Principles</h4>
+          <ul class="list">
+            <li>Hire for slope and integrity</li>
+            <li>Make expectations explicit</li>
+            <li>Measure and improve weekly</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Focus areas</h4>
+          <ul class="list">
+            <li>Expert networks and research data firms</li>
+            <li>Fintech and SaaS</li>
+            <li>Engineering and design teams</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="sectionHead">
+        <h2>Contact</h2>
+        <p>Tell us what you are building and we will reply within one business day</p>
+      </div>
+
+      <form class="contactForm" onsubmit="return handleSubmit(event)">
+        <div class="inputGroup">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="inputGroup">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="inputGroup full">
+          <label for="message">How can we help</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btnPrimary" type="submit">Send message</button>
+        <p class="formNote">This demo form does not send email yet. I can wire it to Netlify Forms or a Google Sheet when you are ready.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="siteFooter">
+    <p>© <span id="year"></span> Outsentia. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
